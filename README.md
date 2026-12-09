@@ -7,7 +7,7 @@
 
 ---
 
-**QA Automation Engineer** with 3+ years supporting and testing enterprise web and mobile platforms for financial services clients, including **Bank of America**. Experienced in **Playwright/TypeScript** test suites, **GitLab CI/CD** quality gates and change control, root cause analysis, and **n8n workflow automation** for onboarding, exception routing, and scheduled reporting.
+**QA Automation Engineer** with 3+ years supporting and testing enterprise web platforms for financial services clients, including **Bank of America**. Experienced in **Playwright/TypeScript** test suites, **GitLab CI/CD** quality gates and change control, root cause analysis, and **n8n workflow automation** for onboarding, exception routing, and scheduled reporting.
 
 Apply **Google Cybersecurity** training (NIST CSF, OWASP principles, access control, network security, and risk assessment) to test design, input validation, insecure link checks, and security review of AI-generated code. Also champion **WCAG 2.1 AA & 2.2 accessibility compliance** across AEM properties and AI-powered tools.
 
