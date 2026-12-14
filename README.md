@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Michael Allen</h1>
-<h3 align="center">QA Automation Engineer | Workflow Automation & Security-Focused Testing</h3>
+<h3 align="center">Software QA Engineer | Security-Focused Testing</h3>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=mallen356&label=Profile%20views&color=c9a84c&style=flat" alt="mallen356" />
@@ -7,7 +7,7 @@
 
 ---
 
-**QA Automation Engineer** with 3+ years supporting and testing enterprise web platforms for financial services clients, including **Bank of America**. Experienced in **Playwright/TypeScript** test suites, **GitLab CI/CD** quality gates and change control, root cause analysis, and **n8n workflow automation** for onboarding, exception routing, and scheduled reporting.
+**Software QA Engineer** with 3+ years supporting and testing enterprise web platforms for financial services clients, including **Bank of America**. Experienced in **Playwright/TypeScript** test suites, **GitLab CI/CD** quality gates and change control, root cause analysis, and **n8n workflow automation** for onboarding, exception routing, and scheduled reporting.
 
 Apply **Google Cybersecurity** training (NIST CSF, OWASP principles, access control, network security, and risk assessment) to test design, input validation, insecure link checks, and security review of AI-generated code. Also champion **WCAG 2.1 AA & 2.2 accessibility compliance** across AEM properties and AI-powered tools.
 
